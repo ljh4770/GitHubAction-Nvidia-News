@@ -1,12 +1,13 @@
 # Latest NVIDIA News (top 10)
-_Last updated: **2026-11-30 14:31:21**_
+_Last updated: **2026-12-01 04:57:42**_
 
-- [Congress, Wall Street React to Jensen Huang’s Return to Nvidia](https://www.today.com/video/congress-wall-street-react-to-jensen-huang-s-return-to-nvidia-274315333596) (Published: 2026-11-29)
-- [Acer Nitro 85: Intel Core Ultra 5 225F , RTX 5070 Graphics, 16GB DDR5, 1TB SSD, Wi-Fi 7 + Free Games $1379.99](https://slickdeals.net/f/20434074-acer-nitro-85-intel-core-ultra-5-225f-rtx-5070-graphics-16gb-ddr5-1tb-ssd-wi-fi-7-free-games-1379-99) (Published: 2026-11-29)
-- [It’s your last chance to score up to $1,650 off iBuyPower gaming PCs ahead of Cyber Monday](https://www.tomshardware.com/desktops/gaming-pcs/its-your-last-chance-to-score-up-to-usd1-650-off-ibuypower-gaming-pcs-ahead-of-cyber-monday-beat-black-friday-week-prices-with-further-cuts-to-pre-built-rigs-with-top-spec-amd-and-nvidia-components) (Published: 2026-11-29)
-- [‘Flirting with a freedom of speech VIOLATION’: Journalist on Trump’s ‘super intelligence’ mandate](https://biztoc.com/x/ae8465d5ec37aca0) (Published: 2026-11-29)
-- [Sunday Summary: Before the Turkey Was Even Carved!](https://commercialobserver.com/2026/11/sunday-summary-before-the-turkey-was-even-carved/) (Published: 2026-11-29)
-- [dreamference 0.9.9](https://pypi.org/project/dreamference/0.9.9/) (Published: 2026-11-29)
-- [If You Were Planning to Tear the Copper Wiring Out of Your House After AI Destroys Your Job, We Have Bad News](https://futurism.com/future-society/copper-wiring-commodities-trade-economy-slump) (Published: 2026-11-29)
-- [ax-engine-sglang 0.6.3](https://pypi.org/project/ax-engine-sglang/0.6.3/) (Published: 2026-11-29)
-- [Jensen Huang Faces Senate Grilling On Export Controls As Marvell Earnings, Jobs Data Set Up High-Stakes Week](https://www.ibtimes.com.au/nvidia-jensen-huang-senate-ai-chip-export-controls-1879550) (Published: 2026-11-29)
+- [티냅스, ‘제5회 K-디지털 그랜드 챔피언십’ 최우수상…AI 에이전트 실행 전 검증 기술 입증](https://besuccess.com/?p=188398) (Published: 2026-11-30)
+- [Here's Why the AI Stock Meltdown Has Created a Generational Buying Opportunity](https://biztoc.com/x/4097f7d554b7b1b3) (Published: 2026-11-30)
+- [Rep. Khanna vows to press Huang on Nvidia chips in China, and an earthquake rattles Los Angeles: Weekend Rundown](https://biztoc.com/x/c73634a1584c009f) (Published: 2026-11-30)
+- [Taiwan's Gigabyte traces AI servers reportedly found in China to Malaysian customer](https://m.economictimes.com/tech/artificial-intelligence/taiwans-gigabyte-traces-ai-servers-reportedly-found-in-china-to-malaysian-customer/articleshow/136281801.cms) (Published: 2026-11-30)
+- [Rep. Khanna vows to press Huang on Nvidia chips in China, and an earthquake rattles Los Angeles: Weekend Rundown - NBC News](https://slashdot.org/firehose.pl?op=view&id=186911349) (Published: 2026-11-30)
+- [Dan Ives Says Nvidia CEO Jensen Huang's DC Trip Could Help Tech Stocks - Invesco QQQ Trust, Series 1…](https://biztoc.com/x/ee2fe3fd8f8ac297) (Published: 2026-11-30)
+- [XCL Runs Xbox Series Games on Windows With No Emulation, Starting With Minecraft Preview and Unicorn Overlord](https://lockergnome.com/pick-79462df102bebb2b37234a79cacfb6c3213538bb06d60ff2feac23cf2ca37d51/) (Published: 2026-11-30)
+- [XCL Runs Xbox Series Games on Windows With No Emulation, Starting With Minecraft Preview and Unicorn Overlord](https://lockergnome.com/xcl-runs-xbox-series-games-on-windows-with-no-emulation-starting/) (Published: 2026-11-30)
+- [US lawmakers to question Nvidia's Huang over China espionage fears](https://www.business-standard.com/world-news/us-lawmakers-to-question-nvidia-s-huang-over-chip-sales-to-china-spying-126113000192_1.html) (Published: 2026-11-30)
+- [Bitcoin climbs back above $60,000 as AI stocks rebound](https://cryptobriefing.com/bitcoin-back-above-60000-ai-stocks-rebound/) (Published: 2026-11-30)
