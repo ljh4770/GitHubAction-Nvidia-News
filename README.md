@@ -1,13 +1,12 @@
 # Latest NVIDIA News (top 10)
-_Last updated: **2026-12-18 02:37:23**_
+_Last updated: **2026-12-18 08:45:48**_
 
-- [Trump says Amazon, Microsoft will be allowed to sign White House Accord](https://www.business-standard.com/world-news/trump-says-amazon-microsoft-will-be-allowed-to-sign-white-house-accord-126121700108_1.html) (Published: 2026-12-17)
-- [SpaceX傳攜手博通自研AI晶片　擬交台積電代工](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_f01f7a15-2d80-4e0c-86c9-719d7b455908) (Published: 2026-12-17)
-- [US$200mil of Nvidia chips found in stolen US truck trailers](https://www.freemalaysiatoday.com/category/world/2026/12/17/us-200mil-of-nvidia-chips-found-in-stolen-us-truck-trailers) (Published: 2026-12-17)
-- ['Tip of the iceberg': Alarm as cable accuses Lutnick of ignoring 'industrial-scale' scheme](https://www.rawstory.com/howard-lutnick-2678757610/) (Published: 2026-12-17)
-- [SpaceX Teams Up With Broadcom on AI Chips: Report](https://biztoc.com/x/88a999809f591d4f) (Published: 2026-12-17)
-- [Trump says Amazon, Microsoft will be allowed to sign White House Accord](https://m.economictimes.com/tech/technology/trump-says-amazon-microsoft-will-be-allowed-to-sign-white-house-accord/articleshow/136807121.cms) (Published: 2026-12-17)
-- [美國議員點名台成輝達走私中心　經濟部回應](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_03ea5635-d2e1-49c6-a3d3-ba34daae6ab7) (Published: 2026-12-17)
-- [Chinese companies hunt for access to AI chips in cat-and-mouse game with US](https://m.economictimes.com/news/international/world-news/chinese-companies-hunt-for-access-to-ai-chips-in-cat-and-mouse-game-with-us/articleshow/136807066.cms) (Published: 2026-12-17)
-- [California police chase uncovers more than $200M worth of stolen Nvidia chips](https://m.economictimes.com/news/international/world-news/california-police-chase-uncovers-more-than-200m-worth-of-stolen-nvidia-chips/articleshow/136807009.cms) (Published: 2026-12-17)
-- ['Asleep at the wheel': Lutnick's staffers expose warnings he brushed aside amid scandal](https://www.rawstory.com/howard-lutnick-2678757424/) (Published: 2026-12-17)
+- [Commerce Secretary Lutnick is testifying to a hostile Senate seeking answers on Nvidia](https://www.mysanantonio.com/business/article/commerce-secretary-lutnick-is-testifying-to-a-22585197.php) (Published: 2026-12-17)
+- [Commerce Secretary Lutnick is testifying to a hostile Senate seeking answers on Nvidia](https://www.expressnews.com/business/article/commerce-secretary-lutnick-is-testifying-to-a-22585197.php) (Published: 2026-12-17)
+- [Howard Lutnick Is Testifying To A Hostile Senate Seeking Answers On Nvidia](https://www.huffpost.com/entry/lutnick-senate-hearing-nvidia_n_6b239ee2e4b0be1abaf11438) (Published: 2026-12-17)
+- [Is Eli Lilly the Next Nvidia? CIO Says Weight-Loss Opportunity Is ‘Just Getting Started’ as Morgan Stanle](https://biztoc.com/x/e3702995f60b71c4) (Published: 2026-12-17)
+- [nemo-fabric-adapters-openhands 0.9.0a20261217](https://pypi.org/project/nemo-fabric-adapters-openhands/0.9.0a20261217/) (Published: 2026-12-17)
+- [nemo-fabric-collector 0.9.0a20261217](https://pypi.org/project/nemo-fabric-collector/0.9.0a20261217/) (Published: 2026-12-17)
+- [2027: Five major events to watch, from El Niño to Women’s World Cup](https://punchng.com/2027-five-major-events-to-watch-from-el-nino-to-womens-world-cup/) (Published: 2026-12-17)
+- [Fortune Electric transformer orders stretch to 2030 despite AI supply chain valuation correction](https://www.digitimes.com/news/a20261217PD228/fortune-electric-supply-chain-2030-data-revenue.html) (Published: 2026-12-17)
+- [Alienware Aurora Gaming PC: Intel Ultra 7 265KF, RTX 5070, 32GB DDR5, 1TB SSD $1799.99](https://slickdeals.net/f/20547060-alienware-aurora-gaming-pc-intel-ultra-7-265kf-rtx-5070-32gb-ddr5-1tb-ssd-1799-99) (Published: 2026-12-17)
