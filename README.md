@@ -1,13 +1,12 @@
 # Latest NVIDIA News (top 10)
-_Last updated: **2026-12-20 10:27:38**_
+_Last updated: **2026-12-20 15:46:34**_
 
-- [What CEOs are wearing this winter, from $249 Salomon boots to coats that cost thousands](https://www.businessinsider.com/what-top-ceos-wearing-winter-2026-12) (Published: 2026-12-19)
-- [Too junior for the future](https://www.businessinsider.com/computer-science-graduates-job-market-ai-era-2026-12) (Published: 2026-12-19)
-- [zwaan-inference-cuda 0.1.0a3](https://pypi.org/project/zwaan-inference-cuda/0.1.0a3/) (Published: 2026-12-19)
-- [How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI](https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html) (Published: 2026-12-19)
-- [The Market Correction Is Pricing A Slowdown, Not A Recession](https://realinvestmentadvice.com/resources/blog/the-market-correction-is-pricing-a-slowdown-not-a-recession/) (Published: 2026-12-19)
-- [Show HN: An agent that mails Christmas cards without ever seeing an address](https://github.com/Yigtwxx/address-unknown) (Published: 2026-12-19)
-- [Nvidia shares some details, faces more questions on Jensen Huang's reinstatement as CEO](https://www.thehindubusinessline.com/news/world/nvidia-shares-some-details-faces-more-questions-on-jensen-huangs-reinstatement-as-ceo/article71834131.ece) (Published: 2026-12-19)
-- [Wall Street’s value trade faces shakeup in best year since 2000](https://m.economictimes.com/markets/us-stocks/news/wall-streets-value-trade-faces-shakeup-in-best-year-since-2000/articleshow/136872655.cms) (Published: 2026-12-19)
-- [Deloitte India launches Nvidia-powered digital twin for AI data centres](https://www.business-standard.com/technology/tech-news/deloitte-india-launches-nvidia-powered-digital-twin-for-ai-data-centres-126121900349_1.html) (Published: 2026-12-19)
-- [悄悄切割？川普改口「透過代表」聯繫黃仁勳](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_61010e37-6c0d-4c2d-b781-bd2b989a72d1) (Published: 2026-12-19)
+- [HTrace: World Space Global Illumination V2 by IPGames](https://assetstore.unity.com/packages/tools/level-design/htrace-world-space-global-illumination-v2-447550) (Published: 2026-12-19)
+- ['Crazy in love with Alice?': Jensen Huang s*x secrets spill on Senate floor; NVIDIA chips under fire](https://economictimes.indiatimes.com/news/international/world-news/crazy-in-love-with-alice-jensen-huang-sx-secrets-spill-on-senate-floor-nvidia-chips-under-fire/videoshow/136880120.cms) (Published: 2026-12-19)
+- [跨黨派施壓反制AI晶片管制！外媒揭黃仁勳在拜登任內亦曾強硬槓上白宮](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_5c974b82-13eb-42e5-b18f-447cb85c2c04) (Published: 2026-12-19)
+- [Valar Atomics Wants 456 Nuclear Reactors In The Utah Desert To Power A 9.6 GW AI Campus](https://www.zerohedge.com/energy/valar-atomics-wants-456-nuclear-reactors-utah-desert-power-96-gw-ai-campus) (Published: 2026-12-19)
+- [Save $200 on the Asus ProArt P14 laptop with Nvidia RTX Spark silicon, 24GB of unified memory, and OLED touchscreen](https://www.techradar.com/pro/im-a-huge-admirer-of-this-asus-proart-p14-laptop-with-nvidia-rtx-spark-n1x-silicon-and-a-stunning-3k-oled-touchscreen-and-its-just-got-a-major-discount) (Published: 2026-12-19)
+- [Acer Predator Atlas 8 review: a hell of a handheld, but with a hefty price](https://www.techradar.com/computing/gaming-pcs/acer-predator-atlas-8) (Published: 2026-12-19)
+- [rag-developer-kit added to PyPI](https://pypi.org/project/rag-developer-kit/) (Published: 2026-12-19)
+- [Show HN: Eyro.ai – Open Robotics and Physics-AI Data Index](https://github.com/samarkandiy/eyro.ai) (Published: 2026-12-19)
+- [Alvin Bragg’s farebeating blind eye and more: Letters to the Editor — Dec. 20, 2026](https://nypost.com/2026/12/19/opinion/alvin-braggs-farebeating-blind-eye-and-more-letters/) (Published: 2026-12-19)
