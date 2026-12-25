@@ -1,12 +1,13 @@
 # Latest NVIDIA News (top 10)
-_Last updated: **2026-12-24 21:37:09**_
+_Last updated: **2026-12-25 01:48:08**_
 
-- [Lutnick’s ‘Wildly False’ Climate Change Video](https://www.factcheck.org/2026/12/lutnicks-wildly-false-climate-change-video/) (Published: 2026-12-23)
-- [伊朗無人機裝輝達晶片 對付美軍](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_a0e98d5e-fa27-40a8-bc21-c88054d29d64) (Published: 2026-12-23)
-- [Wall Street rises as Nvidia gains and inflation bites](https://www.straitstimes.com/business/companies-markets/wall-st-ends-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution) (Published: 2026-12-23)
-- [‘Cupertino’ Creators Michelle & Robert King Accuse Real-Life Tech Bros Of Stealing Plot Points From Their CBS Drama: “Find Your Own”](https://deadline.com/2026/12/cupertino-creators-tech-bros-inteview-1237252754/) (Published: 2026-12-23)
-- [Nasdaq jumps 1% at close as tech stocks rebound](https://biztoc.com/x/362fd8bd6c772728) (Published: 2026-12-23)
-- [US stocks end higher on Nvidia but trade choppy as inflation data spurs caution](https://m.economictimes.com/markets/us-stocks/wall-street-guide/us-stocks-end-higher-on-nvidia-but-trade-choppy-as-inflation-data-spurs-caution/articleshow/136996086.cms) (Published: 2026-12-23)
-- [fermion-research 0.3.18](https://pypi.org/project/fermion-research/0.3.18/) (Published: 2026-12-23)
-- [U.S. and China extend trade truce by 6 months in surprise announcement](https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200) (Published: 2026-12-23)
-- [fermion-research 0.3.17](https://pypi.org/project/fermion-research/0.3.17/) (Published: 2026-12-23)
+- [Foxconn pushes into semi-humanoid robots, backed by subsidiary Pan-International, partner Nvidia](https://www.digitimes.com/news/a20261224PD210/foxconn-subsidiary-nvidia-automation-robot.html) (Published: 2026-12-24)
+- [How much does Nvidia pay? Software engineers can earn up to ₹4 crore, while VP of legal salary reaches ₹6 crore](https://www.livemint.com/companies/news/how-much-does-nvidia-pay-software-engineers-can-earn-up-to-rs-4-crore-while-vp-of-legal-salary-reaches-rs-6-crore-11798075456509.html) (Published: 2026-12-24)
+- [U.S. and China agree to extend trade truce by another six months](https://biztoc.com/x/12089dafc8feea31) (Published: 2026-12-24)
+- [Gas Demand After 2027 Depends on Whether Will AI Pay for Itself](https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html) (Published: 2026-12-24)
+- [fermion-research 0.3.21](https://pypi.org/project/fermion-research/0.3.21/) (Published: 2026-12-24)
+- [Global Market Today: Asian stocks gain on tech rebound, trade truce](https://m.economictimes.com/markets/us-stocks/news/global-market-today-asian-stocks-gain-on-tech-rebound-trade-truce/articleshow/137000012.cms) (Published: 2026-12-24)
+- [Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B](https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF) (Published: 2026-12-24)
+- [Could Be a Major AI Winner in 2027 as Wall Street Bets on Optical Networking](https://biztoc.com/x/f5e2540266c4e70a) (Published: 2026-12-24)
+- [Altimeter’s Brad Gerstner Scoops Up Nvidia And CoreWeave After Steep Selloff, Says ‘Too Cheap To Ignore’](https://biztoc.com/x/963c82347d094b8f) (Published: 2026-12-24)
+- [SpaceX Shorts Lose $700M After Dual Starship Catch And Report Of $250B Nvidia Chip Buy, Says S3 Partners: Longs Gain $1.9B](https://biztoc.com/x/9bafe485dfb92419) (Published: 2026-12-24)
