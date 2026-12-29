@@ -1,12 +1,13 @@
 # Latest NVIDIA News (top 10)
-_Last updated: **2026-12-29 11:43:18**_
+_Last updated: **2026-12-29 19:12:15**_
 
-- [Trump Warns of 'Inevitable' China Attack on Taiwan Over AI Chip Bill He Won't Sign but Will Let Become Law](https://www.ibtimes.com.au/trump-china-chip-bill-taiwan-tensions-1882101) (Published: 2026-12-28)
-- [Asus quietly scrubs 'next-generation graphics cards' from CES 2027 tease — January 5 ROG event now promises 'innovative' GPU and power solutions](https://www.tomshardware.com/pc-components/gpus/asus-quietly-scrubs-next-generation-graphics-cards-from-ces-2027-tease-january-5-rog-event-now-promises-innovative-gpu-and-power-solutions) (Published: 2026-12-28)
-- [Nvidia may reshuffle AI chip testing unit](https://biztoc.com/x/a0d2c1d38353cb55) (Published: 2026-12-28)
-- [nvidia-dali-tf-plugin-nightly-cuda130 2.6.0.dev20261228](https://pypi.org/project/nvidia-dali-tf-plugin-nightly-cuda130/2.6.0.dev20261228/) (Published: 2026-12-28)
-- [Singapore Charges Megaspeed in Nvidia Chip Diversion Case - The New York Times](https://slashdot.org/firehose.pl?op=view&id=187169638) (Published: 2026-12-28)
-- [China says US trade policies undermine interests of own allies](https://www.freemalaysiatoday.com/category/business/2026/12/28/china-says-us-trade-policies-undermine-interests-of-own-allies) (Published: 2026-12-28)
-- [Is Michael Burry Right About the A.I. Boom?](https://www.newyorker.com/magazine/2027/01/04/is-michael-burry-right-about-the-ai-boom) (Published: 2026-12-28)
-- [Rogue AI, an Alleged Spy, and a $6.3 Billion Heist: The 8 Biggest Breaches of 2026](https://uk.pcmag.com/security/169187/rogue-ai-an-alleged-spy-and-a-63-billion-heist-the-8-biggest-breaches-of-2026) (Published: 2026-12-28)
-- [Elon Musk, Jensen Huang, Hollywood and big pharma — these were 2026’s surprise winners and losers in business](https://nypost.com/2026/12/28/business/elon-musk-conquered-wall-street-david-ellison-took-over-hollywood-and-jensen-huang-endured-a-year-from-hell-2026s-business-winners-and-losers/) (Published: 2026-12-28)
+- [SK hynix HBM4E Enters Mass Production as an 8-High, 32GB Stack Before Customer Qualification Wraps](https://www.storagereview.com/news/sk-hynix-hbm4e-mass-production-8-high-32gb-stack) (Published: 2026-12-28)
+- [cuda-mpc added to PyPI](https://pypi.org/project/cuda-mpc/) (Published: 2026-12-28)
+- ['Huang blijft sowieso Nvidia-topman zolang Trump president is' | BNR Beurs x DGTS over techjaar 2026](https://omny.fm/shows/degrotetechshow/toekomst-jensen-huang-veilig-zolang-trump-er-zit) (Published: 2026-12-28)
+- [MSI Cyborg 15 Max gaming laptop with RTX 5070 receives 40% discount](https://www.notebookcheck.net/MSI-Cyborg-15-Max-gaming-laptop-with-RTX-5070-receives-40-discount.1490372.0.html) (Published: 2026-12-28)
+- [Cuba Strike Reports and China Chip Curbs Weigh on Bitcoin Below $50K](https://bitcoinfoundation.org/news/bitcoin/cuba-strike-reports-and-china-chip-curbs-weigh-on-bitcoin-below-50k/) (Published: 2026-12-28)
+- [2 "Magnificent Seven" Stocks to Buy Hand Over Fist in 2027](https://biztoc.com/x/60a82225613c1a1a) (Published: 2026-12-28)
+- [Why is everyone excited to be unemployed?](https://foal.neocities.org/post/llm_programming) (Published: 2026-12-28)
+- [Ghost of Yōtei’s Unofficial PC Port Is Out Now, Featuring NVIDIA DLSS, Hardware Ray Tracing and Frame Generation via Modder alielmorsy’s KytyPS5-Based Build](https://wccftech.com/ghost-of-yotei-unofficial-pc-port-dlss-ray-tracing-frame-generation/) (Published: 2026-12-28)
+- [Anthropic, Nvidia soar — but OpenAI growth stalls and AI risk warnings mount](https://biztoc.com/x/4d603ff5d52b28d3) (Published: 2026-12-28)
+- [China’s Monopoly vs. Trump’s Cards](https://dailyreckoning.com/post/chinas-monopoly-vs-trumps-cards) (Published: 2026-12-28)
