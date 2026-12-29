@@ -1,13 +1,12 @@
 # Latest NVIDIA News (top 10)
-_Last updated: **2026-12-29 03:42:52**_
+_Last updated: **2026-12-29 11:43:18**_
 
-- [Singapore charges Megaspeed with illegally transferring Nvidia chips](https://www.aljazeera.com/economy/2026/12/28/singapore-charges-megaspeed-with-illegally-transferring-nvidia-chips) (Published: 2026-12-28)
-- [DIGITIMES Insight: Arm's AGI CPU turns Nvidia, Qualcomm from licensees into server chip rivals](https://www.digitimes.com/news/a20261228PD214/arm-cpu-agi-qualcomm-nvidia.html) (Published: 2026-12-28)
-- [Show HN: Snowmoon – A machine learning framework in LuaJIT](https://github.com/snowmoonml/snowmoonml) (Published: 2026-12-28)
-- [Trump says he won't sign chips export control bill but it will become law without him](https://www.thehindubusinessline.com/info-tech/trump-says-he-wont-sign-chips-export-control-bill-but-it-will-become-law-without-him/article71863810.ece) (Published: 2026-12-28)
-- [川普再稱台灣屬中國 國民黨團：嚴厲訊號外交部應釐清](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_4ee6ae36-698b-4087-bf37-515910c08c97) (Published: 2026-12-28)
-- [Asian stocks sink as Trump to allow US chip bill to become law](https://biztoc.com/x/71531309334a1117) (Published: 2026-12-28)
-- [Singapore charges 5 people, 7 firms including Megaspeed over illegal Nvidia chip transfer](https://m.economictimes.com/news/international/business/singapore-charges-5-people-7-firms-including-megaspeed-over-illegal-nvidia-chip-transfer/articleshow/137095631.cms) (Published: 2026-12-28)
-- [SK Hynix starts HBM4E chip production as Samsung rivalry intensifies](https://m.economictimes.com/tech/technology/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies/articleshow/137095479.cms) (Published: 2026-12-28)
-- [Singapore becomes first country to charge Megaspeed in Nvidia chip scandal](https://biztoc.com/x/191cefc049256d5a) (Published: 2026-12-28)
-- [fermion-research 0.3.44](https://pypi.org/project/fermion-research/0.3.44/) (Published: 2026-12-28)
+- [Trump Warns of 'Inevitable' China Attack on Taiwan Over AI Chip Bill He Won't Sign but Will Let Become Law](https://www.ibtimes.com.au/trump-china-chip-bill-taiwan-tensions-1882101) (Published: 2026-12-28)
+- [Asus quietly scrubs 'next-generation graphics cards' from CES 2027 tease — January 5 ROG event now promises 'innovative' GPU and power solutions](https://www.tomshardware.com/pc-components/gpus/asus-quietly-scrubs-next-generation-graphics-cards-from-ces-2027-tease-january-5-rog-event-now-promises-innovative-gpu-and-power-solutions) (Published: 2026-12-28)
+- [Nvidia may reshuffle AI chip testing unit](https://biztoc.com/x/a0d2c1d38353cb55) (Published: 2026-12-28)
+- [nvidia-dali-tf-plugin-nightly-cuda130 2.6.0.dev20261228](https://pypi.org/project/nvidia-dali-tf-plugin-nightly-cuda130/2.6.0.dev20261228/) (Published: 2026-12-28)
+- [Singapore Charges Megaspeed in Nvidia Chip Diversion Case - The New York Times](https://slashdot.org/firehose.pl?op=view&id=187169638) (Published: 2026-12-28)
+- [China says US trade policies undermine interests of own allies](https://www.freemalaysiatoday.com/category/business/2026/12/28/china-says-us-trade-policies-undermine-interests-of-own-allies) (Published: 2026-12-28)
+- [Is Michael Burry Right About the A.I. Boom?](https://www.newyorker.com/magazine/2027/01/04/is-michael-burry-right-about-the-ai-boom) (Published: 2026-12-28)
+- [Rogue AI, an Alleged Spy, and a $6.3 Billion Heist: The 8 Biggest Breaches of 2026](https://uk.pcmag.com/security/169187/rogue-ai-an-alleged-spy-and-a-63-billion-heist-the-8-biggest-breaches-of-2026) (Published: 2026-12-28)
+- [Elon Musk, Jensen Huang, Hollywood and big pharma — these were 2026’s surprise winners and losers in business](https://nypost.com/2026/12/28/business/elon-musk-conquered-wall-street-david-ellison-took-over-hollywood-and-jensen-huang-endured-a-year-from-hell-2026s-business-winners-and-losers/) (Published: 2026-12-28)
